@@ -1,0 +1,24 @@
+import { defineConfig, globalIgnores } from "@eslint/config-helpers";
+
+export default defineConfig([
+  globalIgnores([
+    "/node_modules",
+    "/coverage",
+    "/build",
+    ".DS_Store",
+    ".env.local",
+    ".env.development.local",
+    ".env.test.local",
+    ".env.production.local",
+    "npm-debug.log*",
+    "yarn-debug.log*",
+    "yarn-error.log*",
+    ".eslintcache",
+  ]),
+  {
+    languageOptions: {
+      globals: {},
+      parserOptions: {},
+    },
+  },
+]);
